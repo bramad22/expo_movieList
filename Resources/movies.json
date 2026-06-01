@@ -1,152 +1,152 @@
 [
-    {
-        "id": 1,
-        "title": "Deadpool",
-        "genre": "Action",
-        "year": 2016,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.5,
-        "image": "https://www.themoviedb.org/t/p/w1280/VEfCqkbK062Egob26rYQWAJoE7.jpg"
-    },
-    {
-        "id": 2,
-        "title": "Deadpool 2",
-        "genre": "Action",
-        "year": 2018,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.2,
-        "image": "https://image.tmdb.org/t/p/w500/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg"
-    },
-    {
-        "id": 3,
-        "title": "Deadpool vs. Wolverine",
-        "genre": "Action",
-        "year": 2024,
-        "watched": false,
-        "favorite": false,
-        "rating": 0.0,
-        "image": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
-    },
-    {
-        "id": 4,
-        "title": "Smile 2",
-        "genre": "Horror",
-        "year": 2024,
-        "watched": false,
-        "favorite": false,
-        "rating": 0.0,
-        "image": "https://image.tmdb.org/t/p/w500/aE85MnPIsSoSs3978Noo16BRsKN.jpg"
-    },
-    {
-        "id": 5,
-        "title": "F1 - Der Film",
-        "genre": "Sport",
-        "year": 2025,
-        "watched": false,
-        "favorite": false,
-        "rating": 0.0,
-        "image": "https://www.themoviedb.org/t/p/w1280/8IUkPSxOh0KRbbVNYHSyBKQI5J0.jpg"
-    },
-    {
-        "id": 6,
-        "title": "Final Destination: Bloodlines",
-        "genre": "Horror",
-        "year": 2025,
-        "watched": false,
-        "favorite": false,
-        "rating": 0.0,
-        "image": "https://image.tmdb.org/t/p/w500/6WxhEvFsauuACfv8HyoVX6mZKFj.jpg"
-    },
-    {
-        "id": 7,
-        "title": "The Dark Knight",
-        "genre": "Action",
-        "year": 2008,
-        "watched": true,
-        "favorite": true,
-        "rating": 9.0,
-        "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
-    },
-    {
-        "id": 8,
-        "title": "Inception",
-        "genre": "Action",
-        "year": 2010,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.8,
-        "image": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
-    },
-    {
-        "id": 9,
-        "title": "The Shawshank Redemption",
-        "genre": "Drama",
-        "year": 1994,
-        "watched": true,
-        "favorite": true,
-        "rating": 9.3,
-        "image": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
-    },
-    {
-        "id": 10,
-        "title": "Pulp Fiction",
-        "genre": "Crime",
-        "year": 1994,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.9,
-        "image": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
-    },
-    {
-        "id": 11,
-        "title": "The Godfather",
-        "genre": "Crime",
-        "year": 1972,
-        "watched": false,
-        "favorite": false,
-        "rating": 0.0,
-        "image": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
-    },
-    {
-        "id": 12,
-        "title": "Interstellar",
-        "genre": "Adventure",
-        "year": 2014,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.6,
-        "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
-    },
-    {
-        "id": 13,
-        "title": "The Matrix",
-        "genre": "Action",
-        "year": 1999,
-        "watched": true,
-        "favorite": true,
-        "rating": 8.7,
-        "image": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
-    },
-    {
-        "id": 14,
-        "title": "Jurassic Park",
-        "genre": "Adventure",
-        "year": 1993,
-        "watched": true,
-        "favorite": false,
-        "rating": 8.1,
-        "image": "https://image.tmdb.org/t/p/w500/oU7Oq2kFAAlGqbU4VoAE36g4hoI.jpg"
-    },
-    {
-        "id": 15,
-        "title": "Titanic",
-        "genre": "Drama",
-        "year": 1997,
-        "watched": true,
-        "favorite": false,
-        "rating": 7.9,
-        "image": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
-    }
+  {
+    "id": 1,
+    "title": "Deadpool",
+    "genre": "Action",
+    "year": 2016,
+    "watched": true,
+    "favorite": true,
+    "rating": 8.0,
+    "image": "https://www.themoviedb.org/t/p/w1280/VEfCqkbK062Egob26rYQWAJoE7.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Deadpool 2",
+    "genre": "Action",
+    "year": 2018,
+    "watched": true,
+    "favorite": true,
+    "rating": 7.6,
+    "image": "https://image.tmdb.org/t/p/w500/to0spRl1CMDvyUbOnbb4fTk3VAd.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Deadpool vs. Wolverine",
+    "genre": "Action",
+    "year": 2024,
+    "watched": false,
+    "favorite": false,
+    "rating": 7.5,
+    "image": "https://image.tmdb.org/t/p/w500/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Smile 2",
+    "genre": "Horror",
+    "year": 2024,
+    "watched": false,
+    "favorite": false,
+    "rating": 6.7,
+    "image": "https://image.tmdb.org/t/p/w500/aE85MnPIsSoSs3978Noo16BRsKN.jpg"
+  },
+  {
+    "id": 5,
+    "title": "F1 - Der Film",
+    "genre": "Sport",
+    "year": 2025,
+    "watched": false,
+    "favorite": false,
+    "rating": 7.6,
+    "image": "https://www.themoviedb.org/t/p/w1280/8IUkPSxOh0KRbbVNYHSyBKQI5J0.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Final Destination: Bloodlines",
+    "genre": "Horror",
+    "year": 2025,
+    "watched": false,
+    "favorite": false,
+    "rating": 6.7,
+    "image": "https://image.tmdb.org/t/p/w500/6WxhEvFsauuACfv8HyoVX6mZKFj.jpg"
+  },
+  {
+    "id": 7,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "watched": true,
+    "favorite": true,
+    "rating": 9.1,
+    "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Inception",
+    "genre": "Action",
+    "year": 2010,
+    "watched": true,
+    "favorite": true,
+    "rating": 8.8,
+    "image": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+  },
+  {
+    "id": 9,
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "watched": true,
+    "favorite": true,
+    "rating": 9.3,
+    "image": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Pulp Fiction",
+    "genre": "Crime",
+    "year": 1994,
+    "watched": true,
+    "favorite": true,
+    "rating": 8.8,
+    "image": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+  },
+  {
+    "id": 11,
+    "title": "The Godfather",
+    "genre": "Crime",
+    "year": 1972,
+    "watched": false,
+    "favorite": false,
+    "rating": 9.2,
+    "image": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Interstellar",
+    "genre": "Adventure",
+    "year": 2014,
+    "watched": true,
+    "favorite": true,
+    "rating": 8.7,
+    "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 13,
+    "title": "The Matrix",
+    "genre": "Action",
+    "year": 1999,
+    "watched": true,
+    "favorite": true,
+    "rating": 8.7,
+    "image": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Jurassic Park",
+    "genre": "Adventure",
+    "year": 1993,
+    "watched": true,
+    "favorite": false,
+    "rating": 8.2,
+    "image": "https://www.themoviedb.org/t/p/w600_and_h900_face/zgvLWNSKBrufJM8OAtVxJ2s7Nf8.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Titanic",
+    "genre": "Drama",
+    "year": 1997,
+    "watched": true,
+    "favorite": false,
+    "rating": 8.0,
+    "image": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg"
+  }
 ]
